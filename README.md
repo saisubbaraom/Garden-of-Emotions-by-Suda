@@ -1,0 +1,1 @@
+Suda Kavitalu V3. Upload all files to the existing repository root. Poems extracted from PDF pages 5–83 using the original index boundaries; whitespace before combining marks normalized. Author proofreading required for remaining source extraction and spelling issues. New cover is generated artwork; verify its lettering.
